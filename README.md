@@ -1,0 +1,2 @@
+# Securing-SoC-and-Instrument-Cluster-Data-in-EVs-Using-CAN-Authentication-
+This system implements hardware-based secure CAN communication to protect critical automotive data using AES-128 authentication and freshness counters. An ESP32 simulates CAN attacks, while an STM32 detects and rejects malicious messages. Security incidents are stored in SPI Flash and monitored through a Wi-Fi-enabled cloud dashboard.
